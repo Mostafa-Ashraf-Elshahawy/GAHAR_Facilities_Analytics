@@ -24,6 +24,7 @@ from prepare_data import PROCESSED_CSV, PROJECT_ROOT, RAW_CSV, prepare_gahar_dat
 
 REPORTS_DIR = PROJECT_ROOT / "reports"
 DASHBOARD_HTML = REPORTS_DIR / "GAHAR_Interactive_Dashboard.html"
+DASHBOARD_DATA_JSON = REPORTS_DIR / "gahar_dashboard_data.json"
 
 # Accurate (lon, lat) centroids for all 27 Egyptian governorates
 GOV_COORDS: dict[str, tuple[float, float]] = {
@@ -1830,6 +1831,22 @@ def build_dashboard(df: pd.DataFrame) -> Path:
 
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     DASHBOARD_HTML.write_text(html, encoding="utf-8")
+    DASHBOARD_DATA_JSON.write_text(
+        json.dumps(
+            {
+                "records": records,
+                "gov_coords": GOV_COORDS,
+                "gov_ar": GOV_AR,
+                "border_lon": EGYPT_BORDER_LON,
+                "border_lat": EGYPT_BORDER_LAT,
+                "nile_lon": NILE_LON,
+                "nile_lat": NILE_LAT,
+            },
+            ensure_ascii=False,
+            separators=(",", ":"),
+        ),
+        encoding="utf-8",
+    )
     return DASHBOARD_HTML
 
 
