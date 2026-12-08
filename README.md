@@ -3,8 +3,10 @@
 ![Facilities](https://img.shields.io/badge/Facilities-1%2C144-0F2942?style=flat-square)
 ![Governorates](https://img.shields.io/badge/Governorates-27%20(All%20Egypt)-0D9488?style=flat-square)
 ![Cycles](https://img.shields.io/badge/Timeline-2019--2029%20Cycles-2B5B84?style=flat-square)
-![Interactive Dashboard](https://img.shields.io/badge/Dashboard-Offline%20Interactive%20HTML-D97706?style=flat-square)
+[![Live Dashboard](https://img.shields.io/badge/Live%20Dashboard-Open%20on%20Vercel-000000?style=flat-square&logo=vercel)](https://gahar-facilities-dashboard.vercel.app)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square)
+
+> **Live Interactive Dashboard (`EN / العربية`):** **[https://gahar-facilities-dashboard.vercel.app](https://gahar-facilities-dashboard.vercel.app)** — Explore all `1,144` facilities live in your browser (interactive 27-governorate Egypt Map, Arabic/English toggle, instant search & filters, 2027 renewal drill-down, CSV export).
 
 An end-to-end university **Data Analytics** team project (4 members) analyzing Egypt's accredited and registered healthcare facilities from the **General Authority for Healthcare Accreditation and Regulation (GAHAR)** public registry API, evaluating Universal Health Insurance System (**UHIS / التأمين الصحي الشامل**) readiness, entity-level quality gaps, compliance risk hotspots, and 2026–2029 re-accreditation workloads.
 
@@ -31,14 +33,17 @@ An end-to-end university **Data Analytics** team project (4 members) analyzing E
 | **Mostafa Ashraf** | `692300252` | Req 2: Data Understanding & Quality | 15% | Completed | [`01_Data_Understanding.ipynb`](notebooks/01_Data_Understanding.ipynb), Charts `01–03`, Part 2 |
 | **Abdelrahman Amin** | `692300282` | Req 1: Problem Definition & Req 6: Results | 25% | Completed | [`Executive_Summary.md`](reports/Executive_Summary.md), Parts 1 & 6 |
 | **Yousef Abdellatif** | `692330249` | Req 3: Data Prep & Req 4: Methodology | 30% | Completed | [`02_Data_Preparation.ipynb`](notebooks/02_Data_Preparation.ipynb), [`03_Analytical_Methodology.ipynb`](notebooks/03_Analytical_Methodology.ipynb), [`prepare_data.py`](src/prepare_data.py), Parts 3 & 4 |
-| **Kareem Alaa** | `692300273` | **Req 5: EDA & Visualization** | 15% | **Completed** | [`04_EDA_Visualization.ipynb`](notebooks/04_EDA_Visualization.ipynb), Charts `04–07`, [**Bilingual Interactive Dashboard**](reports/GAHAR_Interactive_Dashboard.html), [`GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md), Part 5 |
+| **Kareem Alaa** | `692300273` | **Req 5: EDA & Visualization** | 15% | **Completed** | [**Live Dashboard (Vercel)**](https://gahar-facilities-dashboard.vercel.app), [`04_EDA_Visualization.ipynb`](notebooks/04_EDA_Visualization.ipynb), Charts `04–07`, [`GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md), Part 5 |
 | **All 4 Members** | — | Req 7: Storytelling & Req 8: Reproducibility | 15% | Completed | [`Project_Documentation.docx`](documentation/Project_Documentation.docx), `src/`, `README.md`, `requirements.txt` |
 
 See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distribution.pdf) for detailed role checklists.
 
 ---
 
-> **Interactive Bilingual Dashboard (`EN / العربية`):** Open [`reports/GAHAR_Interactive_Dashboard.html`](reports/GAHAR_Interactive_Dashboard.html) directly in any browser (100% offline — zero server needed) for a clean, user-friendly experience with custom GAHAR emblem, instant Arabic/English toggle, 1-row quick filters (Search, Governorate, Sector & Status pills), 4 hero KPI cards, interactive **27-governorate Egypt Map**, **2027 quarterly renewal drill-down**, and **CSV export**. See [`reports/GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md) for the 4 focused static EDA charts (`04–07`).
+> **Interactive Bilingual Dashboard (`EN / العربية`):**
+> - **Live Web App (Vercel):** **[https://gahar-facilities-dashboard.vercel.app](https://gahar-facilities-dashboard.vercel.app)** — open directly from any device with zero setup.
+> - **Offline Copy:** Open [`reports/GAHAR_Interactive_Dashboard.html`](reports/GAHAR_Interactive_Dashboard.html) locally in any browser (100% offline).
+> - **Static Visual Report:** See [`reports/GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md) for the 4 focused static EDA charts (`04–07`).
 
 ---
 

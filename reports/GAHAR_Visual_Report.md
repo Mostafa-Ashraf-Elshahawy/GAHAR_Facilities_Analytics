@@ -2,7 +2,7 @@
 
 **Author:** Kareem Alaa (`692300273` — Member 4, Requirement 5: EDA & Visualization [15%])  
 **Data Source:** General Authority for Healthcare Accreditation and Regulation (GAHAR), Egypt (`n = 1,144` facilities, 27 governorates, snapshot Dec 7, 2026)  
-**Interactive Deliverable:** Open [**GAHAR_Interactive_Dashboard.html**](./GAHAR_Interactive_Dashboard.html) in any browser (100% offline, one-click **English / Arabic** switch, custom GAHAR emblem, instant Search & Governorate/Sector/Status quick-pills, interactive 27-governorate Egypt Map, 2027 renewal drill-down, and CSV export).
+**Live Interactive Dashboard (Vercel):** **[https://gahar-facilities-dashboard.vercel.app](https://gahar-facilities-dashboard.vercel.app)** (instant public access, one-click **English / Arabic** switch, custom GAHAR emblem, Search & quick-pills, interactive 27-governorate Egypt Map, 2027 renewal drill-down, and CSV export; offline HTML copy also included at [GAHAR_Interactive_Dashboard.html](./GAHAR_Interactive_Dashboard.html)).
 
 ---
 
