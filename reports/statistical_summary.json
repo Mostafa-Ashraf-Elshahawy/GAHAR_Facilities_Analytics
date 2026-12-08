@@ -1,0 +1,91 @@
+{
+  "chi2_tests": [
+    {
+      "factor": "is_uhis_phase1",
+      "label": "UHIS Phase 1 Status",
+      "n": 1126,
+      "chi2": 318.0,
+      "dof": 3,
+      "p_value": 1.26650806301533e-68,
+      "cramers_v": 0.531,
+      "sparse_cells_lt5": 0,
+      "total_cells": 8
+    },
+    {
+      "factor": "region_group",
+      "label": "Regional Group (UHIS / Cairo / Other)",
+      "n": 1126,
+      "chi2": 371.08,
+      "dof": 9,
+      "p_value": 2.0107161167834775e-74,
+      "cramers_v": 0.331,
+      "sparse_cells_lt5": 4,
+      "total_cells": 16
+    },
+    {
+      "factor": "sector_macro",
+      "label": "Macro Sector (Public vs. Private)",
+      "n": 1126,
+      "chi2": 220.91,
+      "dof": 3,
+      "p_value": 1.2751951708632226e-47,
+      "cramers_v": 0.443,
+      "sparse_cells_lt5": 0,
+      "total_cells": 8
+    },
+    {
+      "factor": "sector_label",
+      "label": "Raw Sector Taxonomy",
+      "n": 1126,
+      "chi2": 250.69,
+      "dof": 18,
+      "p_value": 5.889932798686366e-43,
+      "cramers_v": 0.272,
+      "sparse_cells_lt5": 14,
+      "total_cells": 28
+    },
+    {
+      "factor": "category_label",
+      "label": "Facility Category",
+      "n": 1126,
+      "chi2": 403.79,
+      "dof": 24,
+      "p_value": 1.2516744732708894e-70,
+      "cramers_v": 0.346,
+      "sparse_cells_lt5": 15,
+      "total_cells": 36
+    },
+    {
+      "factor": "yearOfIssue_clean",
+      "label": "Standards Edition Year",
+      "n": 1124,
+      "chi2": 501.54,
+      "dof": 9,
+      "p_value": 2.6883766693547216e-102,
+      "cramers_v": 0.386,
+      "sparse_cells_lt5": 2,
+      "total_cells": 16
+    }
+  ],
+  "validity_tests": {
+    "mann_whitney_u": 229655.0,
+    "mann_whitney_p": 5.0513288459985756e-154,
+    "full_median_days": 1095.0,
+    "full_mean_days": 1007.1,
+    "cond_median_days": 364.0,
+    "cond_mean_days": 341.2,
+    "kruskal_h": 775.51,
+    "kruskal_p": 1.546294276946672e-166
+  },
+  "concentration": {
+    "uhis_phase1_count": 554,
+    "uhis_phase1_pct": 48.43,
+    "top5_govs_count": 543,
+    "top5_govs_pct": 47.47,
+    "top10_govs_count": 840,
+    "top10_govs_pct": 73.43,
+    "bottom10_govs_count": 129,
+    "bottom10_govs_pct": 11.28,
+    "governorate_hhi": 668.7
+  }
+}
