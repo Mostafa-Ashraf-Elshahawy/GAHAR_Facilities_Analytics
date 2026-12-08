@@ -31,14 +31,14 @@ An end-to-end university **Data Analytics** team project (4 members) analyzing E
 | **Mostafa Ashraf** | `692300252` | Req 2: Data Understanding & Quality | 15% | Completed | [`01_Data_Understanding.ipynb`](notebooks/01_Data_Understanding.ipynb), Charts `01–03`, Part 2 |
 | **Abdelrahman Amin** | `692300282` | Req 1: Problem Definition & Req 6: Results | 25% | Completed | [`Executive_Summary.md`](reports/Executive_Summary.md), Parts 1 & 6 |
 | **Yousef Abdellatif** | `692330249` | Req 3: Data Prep & Req 4: Methodology | 30% | Completed | [`02_Data_Preparation.ipynb`](notebooks/02_Data_Preparation.ipynb), [`03_Analytical_Methodology.ipynb`](notebooks/03_Analytical_Methodology.ipynb), [`prepare_data.py`](src/prepare_data.py), Parts 3 & 4 |
-| **Kareem Alaa** | `692300273` | **Req 5: EDA & Visualization** | 15% | **Completed** | [`04_EDA_Visualization.ipynb`](notebooks/04_EDA_Visualization.ipynb), Charts `04–10`, [**Interactive Dashboard**](reports/GAHAR_Interactive_Dashboard.html), [`GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md), Part 5 |
+| **Kareem Alaa** | `692300273` | **Req 5: EDA & Visualization** | 15% | **Completed** | [`04_EDA_Visualization.ipynb`](notebooks/04_EDA_Visualization.ipynb), Charts `04–07`, [**Bilingual Interactive Dashboard**](reports/GAHAR_Interactive_Dashboard.html), [`GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md), Part 5 |
 | **All 4 Members** | — | Req 7: Storytelling & Req 8: Reproducibility | 15% | Completed | [`Project_Documentation.docx`](documentation/Project_Documentation.docx), `src/`, `README.md`, `requirements.txt` |
 
 See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distribution.pdf) for detailed role checklists.
 
 ---
 
-> **Interactive Dashboard:** Open [`reports/GAHAR_Interactive_Dashboard.html`](reports/GAHAR_Interactive_Dashboard.html) directly in Chrome/Edge/Firefox (100% offline—zero server required) to explore the **interactive 27-governorate Egypt map**, 5 real-time cross-filters, 8 quick-story presets, 6 dynamic KPI cards, **2027 quarterly renewal drill-down**, Arabic/English facility search, and filtered CSV export.
+> **Interactive Bilingual Dashboard (`EN / العربية`):** Open [`reports/GAHAR_Interactive_Dashboard.html`](reports/GAHAR_Interactive_Dashboard.html) directly in any browser (100% offline — zero server needed) for a clean, user-friendly experience with custom GAHAR emblem, instant Arabic/English toggle, 1-row quick filters (Search, Governorate, Sector & Status pills), 4 hero KPI cards, interactive **27-governorate Egypt Map**, **2027 quarterly renewal drill-down**, and **CSV export**. See [`reports/GAHAR_Visual_Report.md`](reports/GAHAR_Visual_Report.md) for the 4 focused static EDA charts (`04–07`).
 
 ---
 
@@ -59,10 +59,10 @@ python src/fetch_data.py
 # 2. Run reproducible data cleaning & feature engineering -> data/processed/gahar_facilities_clean.csv
 python src/prepare_data.py
 
-# 3. Run statistical validation & regenerate all 10 300-DPI charts -> visualizations/ & reports/statistical_summary.json
+# 3. Run statistical validation & regenerate all 7 300-DPI charts -> visualizations/ & reports/statistical_summary.json
 python src/analytics_pipeline.py
 
-# 4. Build standalone offline interactive dashboard -> reports/GAHAR_Interactive_Dashboard.html
+# 4. Build standalone offline bilingual interactive dashboard -> reports/GAHAR_Interactive_Dashboard.html
 python src/build_dashboard.py
 ```
 
@@ -78,7 +78,7 @@ python src/build_dashboard.py
 │   └── processed/
 │       └── gahar_facilities_clean.csv          # Standardized & enriched dataset (1,144 × 43)
 ├── documentation/
-│   ├── Project_Documentation.docx              # Complete academic report (Parts 1–8 + 10 figures)
+│   ├── Project_Documentation.docx              # Complete academic report (Parts 1–8 + 7 embedded figures)
 │   ├── Team_Task_Distribution.pdf              # 4-member task split & execution plan
 │   └── references/
 │       └── Data Analytics Project Requirements.pdf
@@ -86,28 +86,25 @@ python src/build_dashboard.py
 │   ├── 01_Data_Understanding.ipynb             # Req 2: Schema, missingness, anomalies & quality audit
 │   ├── 02_Data_Preparation.ipynb               # Req 3: Bilingual cleaning, taxonomy & feature engineering
 │   ├── 03_Analytical_Methodology.ipynb         # Req 4: Chi-square, Cramér's V, Mann-Whitney & Kruskal-Wallis
-│   └── 04_EDA_Visualization.ipynb              # Req 5: Executive EDA storytelling, charts 04–10 & dashboard
+│   └── 04_EDA_Visualization.ipynb              # Req 5: Streamlined EDA (4 focused charts 04–07 + bilingual dashboard)
 ├── reports/
-│   ├── GAHAR_Interactive_Dashboard.html        # Standalone offline interactive dashboard (Egypt map + filters + search)
+│   ├── GAHAR_Interactive_Dashboard.html        # Standalone offline bilingual (EN/AR) interactive dashboard
 │   ├── GAHAR_Visual_Report.md                  # Organized EDA visual report with KPI scorecard
 │   ├── Executive_Summary.md                    # Stakeholder findings & prioritized recommendations (Req 6/7)
 │   └── statistical_summary.json                # Verified Chi-square, validity & concentration metrics
 ├── src/
 │   ├── fetch_data.py                           # Live GAHAR API extractor
 │   ├── prepare_data.py                         # Reproducible cleaning & feature engineering module
-│   ├── analytics_pipeline.py                   # Statistical tests & 10-chart 300-DPI generator
-│   └── build_dashboard.py                      # Offline Plotly HTML executive dashboard compiler
+│   ├── analytics_pipeline.py                   # Statistical tests & 7-chart 300-DPI generator
+│   └── build_dashboard.py                      # Offline bilingual Plotly HTML dashboard compiler
 ├── visualizations/
 │   ├── 01_missing_values_diagnostic.png        # Req 2: Raw missingness & zero-variance schema audit
 │   ├── 02_status_vs_active_consistency.png     # Req 2: 61 expired/unspecified active contradictions
 │   ├── 03_governorate_and_sector_coverage.png  # Req 2: Initial governorate & sector volume profile
-│   ├── 04_accreditation_funnel_and_entity_paradox.png   # Req 5: National funnel & EHA vs. MOH paradox
-│   ├── 05_governorate_coverage_and_uhis_equity.png      # Req 5: 27-gov concentration curve & regional gap
-│   ├── 06_facility_category_outcomes_matrix.png         # Req 5: Category outcomes & Lab/Radiology risk
-│   ├── 07_registration_growth_and_uhis_expansion.png    # Req 5: 2019–2026 expansion & private surge
-│   ├── 08_reaccreditation_pipeline_2026_2029.png        # Req 5: Quarterly 2027 tsunami & 142 overdue backlog
-│   ├── 09_validity_cycles_and_standards_editions.png    # Req 5: 3-yr vs. 1-yr cycles & 2025 standards edition
-│   └── 10_gov_category_heatmap_and_risk_map.png         # Req 5: Governorate × category specialization matrix
+│   ├── 04_accreditation_and_entity_paradox.png # Req 5 (#1): National donut & Top 6 entities (EHA vs. MOH)
+│   ├── 05_geography_and_uhis_readiness.png     # Req 5 (#2): Top 10 governorates & 3-tier regional gap
+│   ├── 06_facility_types_and_risk_hotspots.png # Req 5 (#3): Facility types & Labs/Radiology risk hotspots
+│   └── 07_growth_and_2027_renewal_wave.png     # Req 5 (#4): 2019–2026 growth & 2027 quarterly renewal wave
 ├── .gitignore
 ├── README.md
 └── requirements.txt
