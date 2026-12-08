@@ -38,20 +38,6 @@ See [`documentation/Team_Task_Distribution.pdf`](documentation/Team_Task_Distrib
 
 ---
 
-## Visual Highlights (Requirement 5 — EDA & Visualization)
-
-### 1. Accreditation Funnel & The "Curative" Entity Paradox (EHA vs. MOH)
-![Accreditation Funnel and Entity Paradox](visualizations/04_accreditation_funnel_and_entity_paradox.png)
-
-### 2. National Geographic Equity & UHIS Phase 1 Readiness
-![Geographic Equity and UHIS Readiness](visualizations/05_governorate_coverage_and_uhis_equity.png)
-
-### 3. Quarterly Re-Accreditation Tsunami (`2026Q1–2029Q4`) & Overdue Backlog
-![Re-Accreditation Pipeline](visualizations/08_reaccreditation_pipeline_2026_2029.png)
-
-### 4. Governorate × Facility Category Specialization Matrix
-![Governorate Category Heatmap](visualizations/10_gov_category_heatmap_and_risk_map.png)
-
 > **Interactive Dashboard:** Open [`reports/GAHAR_Interactive_Dashboard.html`](reports/GAHAR_Interactive_Dashboard.html) directly in Chrome/Edge/Firefox (100% offline—zero server required) to explore the **interactive 27-governorate Egypt map**, 5 real-time cross-filters, 8 quick-story presets, 6 dynamic KPI cards, **2027 quarterly renewal drill-down**, Arabic/English facility search, and filtered CSV export.
 
 ---
